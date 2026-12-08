@@ -44,8 +44,7 @@ export function BustimeCasePage({ locale }: { locale: Locale }) {
         <CaseGallery result={bustime.result} locale={locale} />
       )}
 
-      {/* Кейс в процессе — без «Следующего кейса», только возврат к портфолио. */}
-      <NextCaseSection locale={locale} />
+      <NextCaseSection next={bustime.nextCase} locale={locale} />
       <SiteFooter locale={locale} />
     </div>
   );

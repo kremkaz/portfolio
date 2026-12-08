@@ -101,7 +101,7 @@ export function VectaCasePage({ locale }: { locale: Locale }) {
 
       {vecta.result && <CaseGallery result={vecta.result} locale={locale} />}
 
-      <NextCaseSection next={vecta.nextCase} locale={locale} />
+      <NextCaseSection locale={locale} />
       <SiteFooter locale={locale} />
     </div>
   );

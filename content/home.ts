@@ -28,17 +28,6 @@ export const cases = {
   heading: "Кейсы",
   items: [
     {
-      tags: ["B2B", "Desktop"],
-      title: "Vecta — сервис для инженеров беспилотного такси",
-      subtitle: "Мониторинг флота и обработка инцидентов",
-      description:
-        "Тестовое на стажировку в Т-Банк. B2B-концепт: как одному инженеру следить за десятками машин.",
-      cover: "/home/vecta-card-cover.jpg",
-      year: "2026",
-      status: "published" as CaseStatus,
-      href: "/cases/vecta",
-    },
-    {
       tags: ["B2C", "Mobile"],
       title: "Tanuki — изменение состава блюда",
       subtitle: "Кастомизация ингредиентов в доставке еды",
@@ -59,6 +48,17 @@ export const cases = {
       status: "published" as CaseStatus,
       href: "/cases/bustime",
     },
+    {
+      tags: ["B2B", "Desktop"],
+      title: "Vecta — сервис для инженеров беспилотного такси",
+      subtitle: "Мониторинг флота и обработка инцидентов",
+      description:
+        "Тестовое на стажировку в Т-Банк. B2B-концепт: как одному инженеру следить за десятками машин.",
+      cover: "/home/vecta-card-cover.jpg",
+      year: "2026",
+      status: "published" as CaseStatus,
+      href: "/cases/vecta",
+    }
   ],
 };
 

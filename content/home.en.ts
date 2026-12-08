@@ -26,17 +26,6 @@ export const homeEn: HomeContent = {
     heading: "Case studies",
     items: [
       {
-        tags: ["B2B", "Desktop"],
-        title: "Vecta — a service for robotaxi engineers",
-        subtitle: "Fleet monitoring and incident management",
-        description:
-          "Test assignment for a T-Bank internship. A B2B concept: how one engineer can keep track of dozens of cars.",
-        cover: "/home/vecta-card-cover.jpg",
-        year: "2026",
-        status: "published" as CaseStatus,
-        href: "/en/cases/vecta",
-      },
-      {
         tags: ["B2C", "Mobile"],
         title: "Tanuki — customizing a dish",
         subtitle: "Ingredient customization for food delivery",
@@ -57,6 +46,17 @@ export const homeEn: HomeContent = {
         status: "published" as CaseStatus,
         href: "/en/cases/bustime",
       },
+      {
+        tags: ["B2B", "Desktop"],
+        title: "Vecta — a service for robotaxi engineers",
+        subtitle: "Fleet monitoring and incident management",
+        description:
+          "Test assignment for a T-Bank internship. A B2B concept: how one engineer can keep track of dozens of cars.",
+        cover: "/home/vecta-card-cover.jpg",
+        year: "2026",
+        status: "published" as CaseStatus,
+        href: "/en/cases/vecta",
+      }
     ],
   },
   skills: {
